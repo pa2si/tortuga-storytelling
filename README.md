@@ -1,8 +1,12 @@
-- v2.3.4
+v2.3.5
+
+- next.js -> 16.5
+
+v2.3.4
 
 next patch -> 16.4.5
 
-- v2.3.3
+v2.3.3
 
 - chore: update dependencies for Node.js 26
 
@@ -10,7 +14,7 @@ Upgrade Next.js, React, Framer Motion, React Icons, and
 react-intersection-observer. Refresh related dependencies and
 apply available npm audit fixes.
 
-- v2.3.2
+v2.3.2
 
 ### Dependency updates
 
